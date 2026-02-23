@@ -8,3 +8,5 @@
 #include "unittest_alex_map.h"
 #include "unittest_alex_multimap.h"
 #include "unittest_nodes.h"
+
+#include "unittest_pim.h"
